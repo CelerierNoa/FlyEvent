@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fly Event</title>
+  <meta name="description" content="Fly Event, prestations vidéo en drônes">
+  <!-- Logo affiché dans l'onglet du navigateur -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+  <!-- ===== EN-TÊTE ===== -->
+  <header class="site-header">
+    <a class="logo" href="#accueil">
+      <img src="images/logo.png" alt="Logo Fly Event">
+      <span>Fly Event</span>
+    </a>
+    <nav>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+      <a class="lang" href="en.html" hreflang="en" lang="en">EN</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== ACCUEIL ===== -->
+    <section id="accueil" class="hero">
+      <div class="hero-content hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Prises de vues aériennes &amp; montage vidéo</p>
+          <h1><em>Là où vos moments et vos lieux<br>prennent de la hauteur</em></h1>
+          <p class="lead">
+            Notre entreprise vous propose des prestations vidéo en drones pour la mise en valeur de bien immobilier, 
+            hôtel, château, parc naturel mais aussi pour des évènements tel que des mariages, anniversaire, EVG/EVJF 
+            et pleins d’autres pour que chaque occasion soit à jamais gravées ailleurs que dans vos esprits.
+          </p>
+          <a class="btn" href="#portfolio">Voir mon portfolio</a>
+          <a class="btn btn-ghost" href="#contact">Me contacter</a>
+        </div>
+        <img class="hero-logo" src="images/logo.png" alt="Fly Event – Drone et montage vidéo">
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="apropos" class="section">
+      <h2>À propos</h2>
+      <div class="two-cols">
+        <p>
+          Je m’appelle Noa Célerier, je suis étudiant en 4ᵉ année d’école d’ingénieur. 
+          <br>Cet automne, j’ai passé un semestre d’études en Norvège,
+           et j’y ai emporté mon drone pour filmer la beauté des paysages et les moments partagés avec des personnes formidables. 
+           J’ai alors réalisé à quel point j’aimais mettre en valeur un lieu ou un souvenir vu du ciel, 
+           et l’idée m’est venue de proposer ce savoir-faire au plus grand nombre. 
+           C’est ainsi qu’est née ma micro-entreprise, Fly Event, afin de vous offrir la possibilité de voir votre bien,
+            votre commerce ou votre événement sous son plus beau jour, depuis le ciel, avec une vidéo soignée et prête à partager.
+        </p>
+        <p>
+          <!-- ✏️ Ajoute tes points forts : matériel utilisé, formations,
+               qualité d'image, rapidité de livraison… -->
+          Du tournage au montage final, je m'occupe de tout : repérage, vol,
+          étalonnage, musique et livraison dans le format dont vous avez besoin.
+          Zone d'intervention : Dijon et Lyon, France .
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="section section-alt">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Prises de vues aériennes</h3>
+          <p>Photos et vidéos par drone : paysages, bâtiments, événements, associations …</p>
+        </article>
+        <article class="card">
+          <h3>Montage vidéo</h3>
+          <p>Montage dynamique, étalonnage, musique, format réseaux sociaux ou paysage.</p>
+        </article>
+        <article class="card">
+          <h3>Projets sur mesure</h3>
+          <p>Un projet précis en tête ? On définit ensemble le rendu et je m'adapte à votre besoin.</p>
+        </article>
+        <!-- ✏️ Copie un bloc <article class="card"> pour ajouter un service -->
+      </div>
+    </section>
+
+    <!-- ===== Portfolio ===== -->
+    <section id="portfolio" class="section">
+      <h2>Portfolio</h2>
+      <p class="section-intro">Voici des exemples de projet sur lequel j'ai pu travailler :
+        A noter que la qualité des vidéos du site internet sont diminuer.
+      </p>
+
+      <div class="videos">
+
+        <!-- Vidéo hébergée dans ton dossier -->
+        <figure class="video-card">
+          <video controls preload="metadata" poster="images/miniature1.png">
+            <source src="videos/Lofoten_edit_v3.mov">
+          </video>
+          <figcaption>
+            <h3>Les Iles Lofotens</h3>
+            <p>Montage vidéo des plus beaux endroits que j'ai pu visité aux iles Lofotens, en Norvège.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Deuxième vidéo hébergée -->
+        <figure class="video-card">
+          <video controls preload="metadata" poster="images/miniature2.png">
+            <source src="videos/peche_lucas.mov">
+          </video>
+          <figcaption>
+            <h3>La pêche en Norvège</h3>
+            <p>Clip vidéo de la pêche d'un ami en Norvège.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Vidéo YouTube (idéal pour les vidéos longues ou lourdes) -->
+        <figure class="video-card">
+          <div class="embed">
+            <!-- ✏️ Remplace VIDEO_ID par l'identifiant de ta vidéo YouTube -->
+            <iframe src="https://www.youtube-nocookie.com/embed/GtcyTSruhrQ"
+                    title="Titre du projet 3" loading="lazy"
+                    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+                    
+          </div>
+          <figcaption>
+            <h3>Les Iles Lofotens</h3>
+            <p>Montage vidéo des plus beaux endroits que j'ai pu visité aux iles Lofotens, en Norvège.</p>
+          </figcaption>
+        </figure>
+      
+        <!-- ✏️ Copie un bloc <figure class="video-card"> pour ajouter une vidéo -->
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <h2>Contact</h2>
+      <p class="section-intro">Un projet ? Parlons-en, devis gratuit.</p>
+      <ul class="contact-list">
+        <li>📋 <a href="Offres.pdf" target="_blank">Voir les offres</a></li>
+        <li>✉️ <a href="mailto:noa.celerier.pro@gmail.com">noa.celerier.pro@gmail.com</a></li>
+        <li>📞 <a href="tel:+33768206109">07 68 20 61 09</a></li>
+        <li>📍 Dijon, Lyon</li>
+        <!-- ✏️ Ajoute tes réseaux : Instagram, YouTube, LinkedIn… -->
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="site-footer">
+    <img class="footer-logo" src="images/logo.png" alt="Logo Fly Event">
+    <p>© <span id="annee"></span> Fly Event</p>
+    <p class="small">
+      <!-- ✏️ Mentions légales obligatoires en France : nom, adresse ou contact,
+           numéro SIRET, hébergeur du site (ex. GitHub Pages). -->
+      SIRET : En cours d'acquisition · Site hébergé par GitHub Pages
+    </p>
+  </footer>
+
+  <script>
+    // Année automatique dans le pied de page
+    document.getElementById("annee").textContent = new Date().getFullYear();
+
+    // Quand on lance une vidéo, on met les autres en pause
+    const videos = document.querySelectorAll("video");
+    videos.forEach(v => {
+      v.addEventListener("play", () => {
+        videos.forEach(other => { if (other !== v) other.pause(); });
+      });
+    });
+  </script>
+</body>
+</html>

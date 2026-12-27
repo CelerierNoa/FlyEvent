@@ -1,0 +1,187 @@
+/* ===== Variables : change les couleurs ici ===== */
+:root {
+  --bg: #FFFFFF;          /* fond principal */
+  --bg-alt: #FFF6EA;      /* fond des sections alternées (crème) */
+  --text: #2B2F33;        /* texte principal (gris anthracite) */
+  --muted: #5F6870;       /* texte secondaire */
+  --orange: #F57C1F;      /* couleur principale (boutons) */
+  --orange-dark: #C85A00; /* orange foncé pour les liens (plus lisible) */
+  --green: #6DB33F;       /* couleur secondaire */
+  --yellow: #FFC21A;      /* touche de lumière */
+  --border: #F1E4D3;      /* bordures des cartes */
+  --radius: 14px;
+  --max: 1100px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: var(--orange-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ===== En-tête ===== */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 5vw;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 3px solid var(--yellow);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--orange-dark);
+}
+.logo img { height: 44px; width: auto; display: block; }
+.logo:hover { text-decoration: none; }
+.site-header nav { display: flex; gap: 22px; }
+.site-header nav a { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+.site-header nav a:hover { color: var(--green); text-decoration: none; }
+
+/* ===== Accueil ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 5vw 60px;
+  /* Dégradé doux inspiré du cercle du logo.
+     ✏️ Pour une photo : url("images/hero.jpg") */
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255, 194, 26, 0.45) 0%, rgba(255, 194, 26, 0) 55%),
+    radial-gradient(circle at 10% 90%, rgba(109, 179, 63, 0.25) 0%, rgba(109, 179, 63, 0) 50%),
+    linear-gradient(180deg, #FFF3E0 0%, #FFFFFF 100%);
+}
+.hero-content { max-width: var(--max); margin: 0 auto; width: 100%; }
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+/* multiply : le fond blanc du logo se fond dans le dégradé */
+.hero-logo {
+  width: 100%;
+  max-width: 420px;
+  justify-self: center;
+  mix-blend-mode: multiply;
+}
+.eyebrow {
+  color: var(--green);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); line-height: 1.1; margin-bottom: 20px; }
+.lead { max-width: 560px; color: var(--muted); font-size: 1.15rem; margin-bottom: 32px; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background: var(--orange);
+  color: var(--text);
+  font-weight: 700;
+  border-radius: 999px;
+  margin: 0 10px 10px 0;
+  box-shadow: 0 4px 12px rgba(245, 124, 31, 0.3);
+  transition: transform 0.15s, filter 0.15s;
+}
+.btn:hover { text-decoration: none; filter: brightness(1.07); transform: translateY(-2px); }
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 2px solid var(--green);
+  box-shadow: none;
+}
+.btn-ghost:hover { background: var(--green); color: #fff; }
+
+/* ===== Sections ===== */
+.section { padding: 90px 5vw; }
+.section > * { max-width: var(--max); margin-left: auto; margin-right: auto; }
+.section-alt { background: var(--bg-alt); }
+.section h2 { font-size: 2rem; margin-bottom: 12px; }
+.section h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--orange), var(--yellow), var(--green));
+}
+.section-intro { color: var(--muted); margin: 18px auto 36px; }
+
+.two-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; margin-top: 28px; color: var(--muted); }
+
+/* ===== Cartes de services ===== */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 28px; }
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--orange);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: 0 4px 14px rgba(43, 47, 51, 0.06);
+}
+.card:nth-child(2) { border-top-color: var(--yellow); }
+.card:nth-child(3) { border-top-color: var(--green); }
+.card h3 { margin-bottom: 10px; }
+.card p { color: var(--muted); }
+
+/* ===== Vidéos ===== */
+.videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; }
+.video-card {
+  background: #fff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 14px rgba(43, 47, 51, 0.08);
+}
+.video-card video { width: 100%; display: block; background: #000; aspect-ratio: 16 / 9; }
+.embed { position: relative; aspect-ratio: 16 / 9; }
+.embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-card figcaption { padding: 18px 20px 22px; }
+.video-card h3 { margin-bottom: 6px; }
+.video-card p { color: var(--muted); font-size: 0.95rem; }
+
+/* ===== Contact ===== */
+.contact-list { list-style: none; display: grid; gap: 12px; font-size: 1.1rem; }
+
+/* ===== Pied de page ===== */
+.site-footer {
+  padding: 36px 5vw;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 4px solid var(--yellow);
+}
+.site-footer .small { font-size: 0.8rem; margin-top: 6px; }
+.footer-logo { height: 90px; width: auto; display: block; margin: 0 auto 10px; }
+
+/* ===== Mobile ===== */
+@media (max-width: 640px) {
+  .site-header nav { gap: 14px; }
+  .site-header nav a { font-size: 0.85rem; }
+  .logo { font-size: 1rem; }
+  .logo img { height: 36px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-logo { order: -1; max-width: 220px; }
+  .section { padding: 64px 5vw; }
+}

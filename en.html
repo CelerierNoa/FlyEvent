@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fly Event</title>
+  <meta name="description" content="Fly Event, drone video services and video editing">
+  <!-- Logo shown in the browser tab -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a class="logo" href="#accueil">
+      <img src="images/logo.png" alt="Fly Event logo">
+      <span>Fly Event</span>
+    </a>
+    <nav>
+      <a href="#apropos">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+      <a class="lang" href="index.html" hreflang="fr" lang="fr">FR</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HOME ===== -->
+    <section id="accueil" class="hero">
+      <div class="hero-content hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Aerial footage &amp; video editing</p>
+          <h1><em>Where your moments and places<br>rise to new heights</em></h1>
+          <p class="lead">
+            Our company offers drone video services to showcase real estate,
+            hotels, châteaux and nature parks, as well as events such as weddings,
+            birthdays, bachelor and bachelorette parties and many more, so that
+            every occasion is preserved forever, beyond your memories.
+          </p>
+          <a class="btn" href="#portfolio">View my portfolio</a>
+          <a class="btn btn-ghost" href="#contact">Contact me</a>
+        </div>
+        <img class="hero-logo" src="images/logo.png" alt="Fly Event – Drone &amp; video editing">
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="apropos" class="section">
+      <h2>About</h2>
+      <div class="two-cols">
+        <p>
+          My name is Noa Célerier, and I am a fourth-year engineering student. This autumn, I spent a semester studying in Norway,
+          and I took my drone with me to film the beauty of the landscapes and the moments shared with wonderful people.
+          I then realized how much I enjoyed showcasing a place or a memory from the sky,
+          and the idea came to me to offer this skill to as many people as possible.
+          That is how my micro-business, Fly Event, was born: to give you the chance to see your property,
+          your business or your event at its best, from the sky, with a polished video that is ready to share.
+        </p>
+        <p>
+          From filming to the final edit, I take care of everything: location scouting, flying,
+          color grading, music and delivery in the format you need.
+          <br>Service area: Dijon and Lyon, France.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="section section-alt">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Aerial footage</h3>
+          <p>Drone photos and videos: landscapes, buildings, events, associations…</p>
+        </article>
+        <article class="card">
+          <h3>Video editing</h3>
+          <p>Dynamic editing, color grading, music, in social media or landscape format.</p>
+        </article>
+        <article class="card">
+          <h3>Custom projects</h3>
+          <p>Have a specific project in mind? We define the final look together and I adapt to your needs.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO ===== -->
+    <section id="portfolio" class="section">
+      <h2>Portfolio</h2>
+      <p class="section-intro">Here are some examples of projects I have worked on.
+        Please note that the video quality on this website has been reduced.
+      </p>
+
+      <div class="videos">
+
+        <!-- Video hosted in your folder -->
+        <figure class="video-card">
+          <video controls preload="metadata" poster="images/miniature1.png">
+            <source src="videos/Lofoten_edit_v3.mov">
+          </video>
+          <figcaption>
+            <h3>The Lofoten Islands</h3>
+            <p>A video edit of the most beautiful places I visited in the Lofoten Islands, Norway.</p>
+          </figcaption>
+        </figure>
+
+        <!-- Second hosted video -->
+        <figure class="video-card">
+          <video controls preload="metadata" poster="images/miniature2.png">
+            <source src="videos/peche_lucas.mov" type="video/mp4">
+          </video>
+          <figcaption>
+            <h3>Project 2 title</h3>
+            <p>Short description of the project.</p>
+          </figcaption>
+        </figure>
+
+        <!-- YouTube video -->
+        <figure class="video-card">
+          <div class="embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/GtcyTSruhrQ"
+                    title="The Lofoten Islands" loading="lazy"
+                    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+          </div>
+          <figcaption>
+            <h3>The Lofoten Islands</h3>
+            <p>A video edit of the most beautiful places I visited in the Lofoten Islands, Norway.</p>
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <h2>Contact</h2>
+      <p class="section-intro">Have a project? Let's talk – free quote.</p>
+      <ul class="contact-list">
+        <li>📋 <a href="Offres.pdf" target="_blank"> View the offers</a></li>
+        <li>✉️ <a href="mailto:noa.celerier.pro@gmail.com">noa.celerier.pro@gmail.com</a></li>
+        <li>📞 <a href="tel:+33768206109">+33 7 68 20 61 09</a></li>
+        <li>📍 Dijon, Lyon, France</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <img class="footer-logo" src="images/logo.png" alt="Fly Event logo">
+    <p>© <span id="annee"></span> Fly Event</p>
+    <p class="small">
+      SIRET: Currently being acquired · Website hosted by GitHub Pages
+    </p>
+  </footer>
+
+  <script>
+    // Automatic year in the footer
+    document.getElementById("annee").textContent = new Date().getFullYear();
+
+    // When a video starts, pause the others
+    const videos = document.querySelectorAll("video");
+    videos.forEach(v => {
+      v.addEventListener("play", () => {
+        videos.forEach(other => { if (other !== v) other.pause(); });
+      });
+    });
+  </script>
+</body>
+</html>
